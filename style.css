@@ -67,3 +67,23 @@ ul.list>li{transition:transform .2s ease}ul.list>li:hover{transform:translateX(4
 .grid button,.grid .more,.yt{transition:transform .2s ease,filter .2s ease,box-shadow .2s ease}.grid button:hover,.grid .more:hover,.yt:hover{transform:translateY(-3px);box-shadow:0 8px 18px rgba(0,0,0,.12)}
 nav a{transition:color .2s}
 }
+
+/* mobile view */
+#menu{display:none}
+@media(max-width:700px){
+html{font-size:17.5px}
+header.site{position:sticky}
+header.site .wrap{flex-wrap:nowrap;padding-top:.6rem;padding-bottom:.6rem}
+#menu{display:inline-flex;align-items:center;font:600 .85rem var(--sans);background:none;border:1px solid var(--rule);color:var(--ink);border-radius:99px;min-height:40px;padding:0 1rem;cursor:pointer}
+nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--rule);flex-direction:column;align-items:stretch;gap:0;padding:.3rem 28px .8rem;box-shadow:0 8px 16px rgba(0,0,0,.06)}
+nav.open{display:flex}
+nav a{padding:.75rem 0;border-bottom:1px solid var(--rule);font-size:1rem}nav a:last-child{border-bottom:0}nav a.on{box-shadow:none;color:var(--link);font-weight:600}
+.band svg{height:200px}.band .wrap{inset:auto 0 1rem 0}.band h1{font-size:34px}.band .role{font-size:.95rem}
+.intro{gap:1.4rem}.photo,img.photo{order:-1;width:72%;max-width:260px;margin:0 auto}
+.links{justify-content:center;gap:.2rem .9rem}
+main{padding:1.8rem 0 3rem}
+h1{font-size:34px}
+.filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem;-webkit-overflow-scrolling:touch}.filters button{flex:none}
+.org img{width:84px;height:84px}
+footer.site .wrap{flex-direction:column;align-items:center;text-align:center}
+}
