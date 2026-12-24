@@ -47,7 +47,7 @@ ul.list{list-style:none;padding:0;margin:0}ul.list>li{margin:0 0 1.2rem}
 dialog{border:0;border-radius:8px;max-width:min(560px,92vw);padding:1.6rem;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0009}
 dialog pre{font:1rem/1.7 var(--serif);white-space:pre-wrap;margin:1rem 0}
 dialog button{font:500 .85rem var(--sans);min-height:40px;padding:0 1rem;border-radius:99px;border:1px solid var(--rule);background:none;color:var(--ink);cursor:pointer}
-img.photo{display:block;object-fit:cover;border:0;padding:0;height:auto}
+img.photo{display:block;object-fit:cover;border:0;padding:0;height:auto;border-radius:14px;box-shadow:0 6px 18px rgba(13,84,87,.12)}
 .grid button b{font:600 1.05rem/1.25 var(--serif);font-style:normal}.grid .first{opacity:.8;font-size:.85rem}
 .grid .more{aspect-ratio:1;display:grid;place-items:center;text-align:center;border:1px solid var(--rule);font:500 .85rem var(--sans);padding:12px}
 @media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
